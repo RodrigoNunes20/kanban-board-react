@@ -1,20 +1,33 @@
-# Kanban Board (React + Vite + Tailwind)
+# Fluxo — Kanban de operações de TI
 
-Quadro Kanban com colunas To do / Doing / Done, criação de tarefas e drag & drop.
+**[Abrir demonstração pública](https://rodrigo-nunes-portfolio-ti.charmingpigeon128.chatgpt.site/kanban-board-react/)** · [Vitrine do portfólio](https://rodrigo-nunes-portfolio-ti.charmingpigeon128.chatgpt.site/)
 
-🔗 **Deploy online: https://kanban-board-react-virid.vercel.app/
+Quadro local de trabalho voltado a rotinas de suporte e operações de TI.
 
-## Tecnologias
-React, Vite, TailwindCSS, @hello-pangea/dnd
+## Funcionalidades
+- Cadastro, edição, remoção e mudança de etapa
+- Prioridade, categoria e prazo; indicadores de tarefas atrasadas
+- Arrastar e soltar e seletor de etapa utilizável pelo teclado
+- Busca, filtro por prioridade, persistência local e restauração dos dados de exemplo
 
-## Execução local
+## Executar localmente
+
+Requer Node.js 22.12 ou superior.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
-Aplicação em `http://localhost:5173/`.
 
-## Destaques
-- Drag & Drop fluido
-- Persistência simples em LocalStorage
-- Layout responsivo
+Siga o endereço exibido no terminal.
+
+```bash
+npm test
+npm run build
+```
+
+O GitHub Actions executa os testes de domínio e a compilação em cada alteração. A camada de regras está em `src/domain.js`, separada da interface React.
+
+## Escopo
+
+Demonstração sem servidor, autenticação real ou dados de terceiros. Os registros são locais ao navegador.
